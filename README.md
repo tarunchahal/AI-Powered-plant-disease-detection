@@ -1,0 +1,1 @@
+# AI-Powered-plant-disease-detection
